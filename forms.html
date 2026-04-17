@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h2>Captcha Form</h2>
+    <form>
+        <fieldset><legend>User Information</legend>
+        <label for="captcha">Enter Captcha:</label>
+        <input type="text" id="captcha" placeholder="Enter the Captcha...." name="captcha">
+        <br>
+        <br>
+        <label for="username">Enter Username:</label>
+        <input type="text" id="username" placeholder="Enter the Username...." name="username">
+        <br>
+        <br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br>
+        <br>
+        <label for="password">Password: <span style="color:red">*</span></label>
+        <input type="password" id="password" name="pwd" required>
+        <br>
+        <br>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone">
+        <br>
+        <br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" min="1" max="100">
+        <br>
+        <br>
+        <label for="profile">Profile URL:</label>
+        <input type="url" id="profile" name="profile">
+        <br>
+        <br>
+        <label for="other">Other:</label>
+        <input type="time" id="other" name="other">
+        <br>
+        <br>
+        <label for="image">Image:</label>
+        <input type="image" src="/HTML/Media/download.jfif">
+        <br>
+        <br>
+        <label for="file">Upload AADHAR:</label>
+        <input type="file" id="file" name="Aadhaar">
+        <br>
+        <br>
+        <label for="range">Rate HTML Out of 5:</label>
+        <input type="range" id="range" min="1" max="5" name="HTML Rating" value="0">
+        <br>
+        <br>
+        <label><input type="checkbox" name="opt1" value="cash">Cash</label>
+        <label><input type="checkbox" name="opt2" value="upi">UPI</label>
+        <label><input type="checkbox" name="opt3" value="rpay">Razorpay</label>
+        <br>
+        <br>
+        <label for="gender">Gender:
+        <input type="radio" id="gender" name="gender" value="male">Male
+        <input type="radio" id="gender" name="gender" value="female">Female
+        </label>
+        <br>
+        <br>
+        <label for="tech">Choose the Tech Stack</label>
+        <select name="tech" id="tech" multiple>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+        </select>
+        <label for="comments">Comments:</label>
+        <textarea name="comments" id="comments" rows="5" cols="10" placeholder="Enter Comments...."></textarea><br><br>
+        <input type="submit">&nbsp;&nbsp;&nbsp;&nbsp;
+        <button type="reset"> Cancel </button>
+        <br>
+        <br>
+        </fieldset>
+    </form>
+</body>
+</html>

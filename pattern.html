@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+</head>
+<body>
+    <h2>User Form</h2>
+    <hr>
+    <br>
+    <form>
+        <!-- User Name Validation -->
+        <label for="en">Name: </label>
+        <input type="text" id="un" name="username" pattern="^[A-Z][a-z]+ [A-Z][a-z]+$" placeholder="First Name Last Name">
+        <br>
+        <br>
+        <!-- Phone Number Validation -->
+        <label for="p">Phone Number:</label>
+        <!--<input type="tel" id="p" name="phoneno" pattern="^[0-9]{10}$" placeholder="10-digit number">-->
+        <!--<input type="tel" id="p" name="phoneno" pattern="^\d{3}-\d{3}-\d{4}$">-->
+        <!--<input type="tel" id="p" name="phoneno" pattern="^[6-9]{1}[0-9]{9}$">-->
+        <input type="tel" id="p" name="phoneno" pattern="^\+91[6-9]{1}\d{2}-\d{3}-\d{4}$">
+        <br>
+        <br>
+        <!-- Password Validation -->
+        <label for="pwd">Password:</label>
+        <!--<input type="password" id="pwd" name="password" pattern="^.{8,}$">-->
+        <!--<input type="password" id="pwd" name="password" pattern="^[A-Za-z\d&%*$@]{8,}$">-->
+        <!--<input type="password" id="pwd" name="password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$">-->
+        <input type="password" id="pwd" name="password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[&%*$@])[A-Za-z\d&%*$@]{12,}">
+        <br>
+        <br>
+        <!-- Email Validation-->
+        <label for="e">Email:</label>
+        <input type="email" id="e" name="email_id" pattern="^[A-Za-z\.-]+ @[A-Za-z0-9]+ \.[A-za-z]{2,}$">
+        <br>
+        <br>
+        <button type="submit">Submit</button> 
+    </form>
+</body>
+</html>
